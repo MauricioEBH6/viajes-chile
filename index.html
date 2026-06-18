@@ -27,12 +27,158 @@
 </head>
 
 <body>
+    <!-- con bg-transparent se logra, como su nombre indica, que el navbar tenga el fondo transparente -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top bg-transparent">
+        <div class="container-fluid mx-3 mx-md-5">
+            <a class="navbar-brand" href="#">
+                <!-- imagen entregada muy grande, asi que limitando el valor con lo dado de ejemplo en Bootstrap quedo ok-->
+                <img src="assets\img\viajes.svg" alt="Logo_viajes_chile" width="30" height="24"
+                    class="d-inline-block align-text-top">
+                Viajes Chile
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav fs-5 text ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Quienes Somos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Destacados</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <header>
+        <div id="carouselExample" class="carousel slide">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="assets\img\carousel1.jpg" class="d-block w-100" alt="Desierto de Atacama">
+                </div>
+                <div class="carousel-item">
+                    <img src="assets\img\carousel2.jpg" class="d-block w-100" alt="Rapa Nui">
+                </div>
+                <div class="carousel-item">
+                    <img src="assets\img\carousel3.jpg" class="d-block w-100" alt="Extremo Sur">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </header>
+    <!-- sección oculta en pantallas pequeñas -->
+    <main class="d-none d-sm-block" style="background-color: #000000;">
+        <article>
+            <header class="mt-auto text-center">
+                <h3 class="pt-5 pb-3">¿QUIÉNES SOMOS?</h3>
+            </header>
 
-
-
-
-
-
+            <!-- con hr genere la línea bajo el titulo del articulo, y al usar w en class puedo modificar su largo -->
+            <hr class="my-4 w-75 mx-auto text-info">
+            <!-- con bg-info se da el color que se solicita, al ya estar oculto en tamaños pequeños solamente se use col -->
+            <figure class="row justify-content-center text-center pb-5 m-0">
+                <div class="col-3">
+                    <div class="bg-info py-1 mb-3">
+                        <i class="fa-solid fa-plane fa-2x"></i>
+                    </div>
+                    <!-- al poner lorem# (# = la cantidad de palabras) y apretar tab se generan 50 palabras -->
+                    <p class="text-start">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Nobis consectetur
+                        enim
+                        veritatis eius minus repellat minima laborum, aliquid nisi laboriosam numquam architecto error
+                        assumenda sapiente blanditiis impedit sed iste? Debitis sapiente excepturi minus! Fugit, sed
+                        reprehenderit deserunt officia consectetur cupiditate laudantium excepturi quos, earum ex minima
+                        assumenda odio eos expedita.</p>
+                </div>
+                <div class="col-3">
+                    <p class="text-start">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Debitis saepe a
+                        consequatur maxime possimus. Architecto recusandae autem labore saepe placeat, dolor in laborum
+                        omnis aliquam facere quis rerum at vitae rem deleniti ipsa ipsum, voluptate tempora. Expedita
+                        quos
+                        odit voluptatibus cumque id totam quis facilis error tenetur. Quis, fuga accusantium!</p>
+                    <div class="bg-info py-1 mt-3">
+                        <i class="fa-solid fa-mountain fa-2x"></i>
+                    </div>
+                </div>
+                <div class="col-3">
+                    <div class="bg-info py-1 mb-3">
+                        <i class="fa-solid fa-route fa-2x"></i>
+                    </div>
+                    <p class="text-start">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat totam quis,
+                        est
+                        expedita voluptas praesentium, modi consectetur, assumenda fugiat veritatis impedit autem
+                        repellat
+                        debitis deserunt id aut nihil ipsum beatae quidem. Nemo alias voluptatibus quis ipsam, ex
+                        molestias
+                        aliquam culpa quae eos, molestiae reiciendis consectetur sint. Maiores delectus dolores quaerat.
+                    </p>
+                </div>
+            </figure>
+        </article>
+        <!-- nuevo articulo para la siguiente sección de Destacados -->
+        <article>
+            <header class="mt-auto text-center">
+                <h3 class="pt-5 pb-3">DESTACADOS</h3>
+            </header>
+            <!-- al usar w-75 puedo pedir que ocupe el 75% de la pantalla, lo que equivale a las 9 columnas usadas por el panel de arriba, quedando asi alineados -->
+            <hr class="my-4 w-75 mx-auto text-info">
+            <div class="w-75 mx-auto pb-5">
+                <div class="row row-cols-4 g-4">
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="assets\img\card1.jpg" class="card-img-top" alt="Lagos">
+                            <div class="card-body bg-info text-white">
+                                <h5 class="card-title">Lorem ipsum dolor sit amet.</h5>
+                                <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. In ipsam deleniti unde dolorum magnam quis minus quibusdam maxime porro!</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="assets\img\card2.jpg" class="card-img-top" alt="Montañas">
+                            <div class="card-body bg-info text-white">
+                                <h5 class="card-title">Lorem ipsum dolor sit amet.</h5>
+                                <p class="card-text">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Accusamus repellat dolore qui laudantium praesentium ea voluptas facere ut libero.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="assets\img\card3.jpg" class="card-img-top" alt="Salar">
+                            <div class="card-body bg-info text-white">
+                                <h5 class="card-title">Lorem ipsum dolor sit amet consectetur adipisicing.</h5>
+                                <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quibusdam, corrupti impedit optio odio aliquam non delectus quis sint eveniet.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100">
+                            <img src="assets\img\card4.jpg" class="card-img-top" alt="Bosque austral">
+                            <div class="card-body bg-info text-white">
+                                <h5 class="card-title">Lorem ipsum dolor sit amet.</h5>
+                                <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi nobis neque, perspiciatis quos nam vitae! Aliquam earum officiis odit!.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </article>
+    </main>
 
     <!-- Bootstrap JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
