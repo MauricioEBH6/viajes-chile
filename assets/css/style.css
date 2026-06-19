@@ -1,9 +1,9 @@
+/* Se agrega sans-serif como fallbacks */
 body {
-    font-family: 'Open Sans';
+    font-family: 'Open Sans'sans-serif;
     color: #ffffff
 }
 
 h1, h2, h3, h4, h5, h6, .navbar-brand {
-    font-family: 'Montserrat';
+    font-family: 'Montserrat' sans-serif;
 }
-
