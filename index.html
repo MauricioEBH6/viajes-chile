@@ -83,8 +83,8 @@
         </div>
     </header>
     <!-- sección oculta en pantallas pequeñas -->
-    <main class="d-none d-sm-block" style="background-color: #000000;">
-        <article>
+    <main style="background-color: #000000;">
+        <article class="d-none d-sm-block">
             <header class="mt-auto text-center">
                 <h3 class="pt-5 pb-3">¿QUIÉNES SOMOS?</h3>
             </header>
@@ -131,7 +131,7 @@
             </figure>
         </article>
         <!-- nuevo articulo para la siguiente sección de Destacados -->
-        <article>
+        <article class="d-none d-sm-block">
             <header class="mt-auto text-center">
                 <h3 class="pt-5 pb-3">DESTACADOS</h3>
             </header>
@@ -144,7 +144,8 @@
                             <img src="assets\img\card1.jpg" class="card-img-top" alt="Lagos">
                             <div class="card-body bg-info text-white">
                                 <h5 class="card-title">Lorem ipsum dolor sit amet.</h5>
-                                <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. In ipsam deleniti unde dolorum magnam quis minus quibusdam maxime porro!</p>
+                                <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. In ipsam
+                                    deleniti unde dolorum magnam quis minus quibusdam maxime porro!</p>
                             </div>
                         </div>
                     </div>
@@ -153,7 +154,8 @@
                             <img src="assets\img\card2.jpg" class="card-img-top" alt="Montañas">
                             <div class="card-body bg-info text-white">
                                 <h5 class="card-title">Lorem ipsum dolor sit amet.</h5>
-                                <p class="card-text">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Accusamus repellat dolore qui laudantium praesentium ea voluptas facere ut libero.</p>
+                                <p class="card-text">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Accusamus
+                                    repellat dolore qui laudantium praesentium ea voluptas facere ut libero.</p>
                             </div>
                         </div>
                     </div>
@@ -162,7 +164,8 @@
                             <img src="assets\img\card3.jpg" class="card-img-top" alt="Salar">
                             <div class="card-body bg-info text-white">
                                 <h5 class="card-title">Lorem ipsum dolor sit amet consectetur adipisicing.</h5>
-                                <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quibusdam, corrupti impedit optio odio aliquam non delectus quis sint eveniet.</p>
+                                <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                                    Quibusdam, corrupti impedit optio odio aliquam non delectus quis sint eveniet.</p>
                             </div>
                         </div>
                     </div>
@@ -171,14 +174,59 @@
                             <img src="assets\img\card4.jpg" class="card-img-top" alt="Bosque austral">
                             <div class="card-body bg-info text-white">
                                 <h5 class="card-title">Lorem ipsum dolor sit amet.</h5>
-                                <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi nobis neque, perspiciatis quos nam vitae! Aliquam earum officiis odit!.</p>
+                                <p class="card-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi nobis
+                                    neque, perspiciatis quos nam vitae! Aliquam earum officiis odit!.</p>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
         </article>
+        <!-- Se agrega una section al final del main con la sección de CONTACTO -->
+        <section>
+            <header class="mt-auto text-center">
+                <h3 class="pt-5 pb-3">CONTACTO</h3>
+            </header>
+            <hr class="my-4 w-75 mx-auto text-info">
+            <div class="w-75 mx-auto pb-5">
+                <div class="mb-3">
+                    <label for="exampleFormControlInput1" class="form-label">Nombre</label>
+                    <input type="text" class="form-control" id="exampleFormControlInput1">
+                </div>
+                <div class="mb-3">
+                    <label for="exampleFormControlInput1" class="form-label">Asunto</label>
+                    <input type="text" class="form-control" id="exampleFormControlInput1">
+                </div>
+                <div class="mb-3">
+                    <label for="exampleFormControlTextarea1" class="form-label">Mensaje</label>
+                    <textarea class="form-control" id="exampleFormControlTextarea1" rows="6"></textarea>
+                </div>
+                <button type="button" class="btn bg-info text-white">Enviar</button>
+            </div>
+        </section>
     </main>
+    <footer class="bg-info py-3 pt-3">
+        <div class="container w-75 mx-auto text-white d-flex flex-column flex-md-row justify-content-between align-items-center">
+
+            <h5 class="mb-3 mb-md-0 fw-bold">VIAJES CHILE</h5>
+            <div class="d-flex gap-3 gap-md-4">
+            <a href="https://github.com" target="_blank">
+                <i class="fa-brands fa-github" style="color: #fff; font-size: 2rem"></i>
+            </a>
+            <a href="https://linkedin.com" target="_blank">
+                <i class="fa-brands fa-linkedin" style="color: #fff; font-size: 2rem"></i>
+            </a>
+            <!-- Se cambia el logo en relación a la maqueta de referencia, ya que twitter no existe, con el fin de poder 
+             dirigir a la pagina actual de dicha compañia, que es X -->
+            <a href="https://x.com" target="_blank">
+                <i class="fa-brands fa-x-twitter" style="color: #fff; font-size: 2rem"></i>
+            </a>
+            <a href="https://facebook.com" target="_blank">
+                <i class="fa-brands fa-square-facebook" style="color: #fff; font-size: 2rem"></i>
+            </a>
+            </div>
+        </div>
+    </footer>
 
     <!-- Bootstrap JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
